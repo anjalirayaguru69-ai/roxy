@@ -1,0 +1,11 @@
+{
+  "name": "Remix Sassy Voice AI Assistant",
+  "description": "Real-time voice-to-voice Android Phone AI Assistant with WhatsApp messaging, phone calls, app launcher, and Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
